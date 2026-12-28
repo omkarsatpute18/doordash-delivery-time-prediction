@@ -1,0 +1,16 @@
+{
+    "selected_model": "HistGradientBoosting",
+    "selection_metric": "mean_cross_validation_mae",
+    "random_state": 42,
+    "development_rows": 6400,
+    "validation_rows": 1600,
+    "cv_folds": 5,
+    "baseline_cv_mae": 7.842152160644531,
+    "baseline_validation_mae": 7.630796875000001,
+    "best_cv_mae": 3.350222125029113,
+    "best_validation_mae": 3.1785272397324658,
+    "cv_improvement_pct": 57.279302206834956,
+    "validation_improvement_pct": 58.34606409003037,
+    "meets_30_percent_validation_threshold": true,
+    "notes": "Development-stage results. The validation split was previously explored. Hidden test labels are unavailable."
+}
