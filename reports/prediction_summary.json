@@ -1,0 +1,29 @@
+{
+    "model": "HistGradientBoosting",
+    "feature_set": "without_restaurant_id",
+    "final_training_rows": 8000,
+    "test_orders": 2000,
+    "predictions_generated": 2000,
+    "submission_columns": [
+        "order_id",
+        "predicted_minutes"
+    ],
+    "training_target_mean": 32.04875,
+    "minimum_prediction": 12.750707866945502,
+    "maximum_prediction": 63.649045472435056,
+    "mean_prediction": 31.427060872360162,
+    "median_prediction": 30.50263458360064,
+    "prediction_std": 8.482872478002616,
+    "validation_reference": {
+        "baseline_mae": 7.630796875000001,
+        "metrics": {
+            "mae": 3.167650589915815,
+            "rmse": 6.62766519157689,
+            "r2": 0.6093795931764738
+        },
+        "improvement_pct": 58.48860031520869
+    },
+    "submission_validation_passed": true,
+    "test_mae": null,
+    "test_mae_note": "Test delivery times are unavailable. Hidden-test MAE cannot be calculated locally."
+}
