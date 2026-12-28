@@ -1,0 +1,46 @@
+{
+    "validation_metrics": {
+        "mae": 3.167650589915815,
+        "rmse": 6.62766519157689,
+        "r2": 0.6093795931764738
+    },
+    "baseline_mae": 7.630796875000001,
+    "improvement_pct": 58.48860031520869,
+    "mean_residual": 0.4124850447675971,
+    "median_absolute_error": 2.373775464640543,
+    "p90_absolute_error": 5.7371146481926925,
+    "p95_absolute_error": 7.053203948686089,
+    "within_5_minutes_pct": 85.125,
+    "maximum_absolute_error": 106.02588125245808,
+    "late_orders_over_60_minutes": {
+        "count": 14,
+        "mae": 51.125659272332314
+    },
+    "top_5_features": [
+        {
+            "feature": "distance_km",
+            "importance_mean": 4.997990421416837,
+            "importance_std": 0.10602984376015213
+        },
+        {
+            "feature": "restaurant_avg_prep_minutes",
+            "importance_mean": 3.379439836226515,
+            "importance_std": 0.09161091938972396
+        },
+        {
+            "feature": "courier_vehicle",
+            "importance_mean": 0.8911600466569254,
+            "importance_std": 0.03039270144401294
+        },
+        {
+            "feature": "order_placed_at",
+            "importance_mean": 0.5923034542628027,
+            "importance_std": 0.030232009371917903
+        },
+        {
+            "feature": "weather",
+            "importance_mean": 0.3867131443212196,
+            "importance_std": 0.02422135022866825
+        }
+    ]
+}

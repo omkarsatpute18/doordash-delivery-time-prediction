@@ -1,0 +1,17 @@
+feature,scenario_value,mean_prediction
+distance_km,1,23.317955577728803
+distance_km,3,29.547145430166715
+distance_km,5,36.79087231880916
+distance_km,8,42.717307108439506
+distance_km,10,48.20544348414758
+restaurant_avg_prep_minutes,8,24.200615732971954
+restaurant_avg_prep_minutes,12,29.10713026482107
+restaurant_avg_prep_minutes,16,34.08550715118434
+restaurant_avg_prep_minutes,20,38.24075424026597
+weather,clear,30.719597250438046
+weather,cloudy,30.827827970622685
+weather,rain,33.240398090060786
+weather,heavy_rain,35.33772867141907
+courier_vehicle,bike,33.68479325516837
+courier_vehicle,scooter,30.68254420175665
+courier_vehicle,car,29.560167294211706
