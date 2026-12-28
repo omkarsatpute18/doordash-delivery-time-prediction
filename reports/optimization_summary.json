@@ -1,0 +1,52 @@
+{
+    "selected_model": "HistGradientBoosting",
+    "selected_feature_set": "without_restaurant_id",
+    "default_cv_mae": 3.3438533432305384,
+    "tuned_cv_mae": 3.354386261310758,
+    "selected_cv_mae": 3.3438533432305384,
+    "tuning_accepted": false,
+    "selected_parameters": {
+        "categorical_features": "from_dtype",
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.08,
+        "loss": "absolute_error",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 180,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "development_validation": {
+        "baseline_mae": 7.630796875000001,
+        "metrics": {
+            "mae": 3.167650589915815,
+            "rmse": 6.62766519157689,
+            "r2": 0.6093795931764738
+        },
+        "improvement_pct": 58.48860031520869
+    },
+    "chronological_robustness": {
+        "training_rows": 6639,
+        "validation_rows": 1361,
+        "baseline_mae": 7.505925343297388,
+        "metrics": {
+            "mae": 2.8745179011040114,
+            "rmse": 4.603811697887595,
+            "r2": 0.7749429745385367
+        },
+        "improvement_pct": 61.703350757799804
+    },
+    "evaluation_limitations": "The random validation split was previously explored. The chronological robustness test uses a configuration selected through random cross-validation over the same overall period."
+}

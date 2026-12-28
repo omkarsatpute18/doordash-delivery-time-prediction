@@ -108,7 +108,7 @@ def engineer_features(X):
     features["month"] = timestamps.dt.month
 
     features["is_weekend"] = (
-        timestamps.dt.dayofweek >= 5
+        timestamps.dt.day_of_week >= 5
     ).astype(int)
 
     features["is_lunch_rush"] = (
@@ -208,6 +208,19 @@ def engineer_features(X):
         :, ENGINEERED_FEATURES
     ].copy()
 
+
+def engineer_features_without_courier(X):
+    """
+    Generate features without relying on assigned
+    courier information.
+    """
+
+    data = X.copy()
+
+    data["courier_vehicle"] = None
+    data["courier_trips_completed"] = np.nan
+
+    return engineer_features(data)
 
 def build_feature_pipeline():
     """
