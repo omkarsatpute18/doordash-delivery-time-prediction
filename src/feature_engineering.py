@@ -102,7 +102,7 @@ def engineer_features(X):
     features["hour"] = timestamps.dt.hour
 
     features["day_of_week"] = (
-        timestamps.dt.dayofweek
+        timestamps.dt.day_of_week
     )
 
     features["month"] = timestamps.dt.month
